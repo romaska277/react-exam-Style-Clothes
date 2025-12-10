@@ -575,3 +575,12 @@ nav ul.nav-list li a {
   line-height: 1.6;
   color: #000000;
 }
+
+@media (max-width: 600px) {
+  .nav-bar {
+    flex-direction: column; 
+  }
+  .footer {
+    text-align: center; 
+  }
+}
